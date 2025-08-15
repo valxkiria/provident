@@ -4,6 +4,6 @@ import transactionsReducer from "../features/transactionsSlice"
 
 export const store = configureStore({
   reducer: {
-    counter: transactionsReducer
+    transactionsReducer: transactionsReducer
   }
 })
