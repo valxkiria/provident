@@ -6,12 +6,28 @@ export type RootState = ReturnType<typeof store.getState>
 export type AppDispatch = typeof store.dispatch
 
 
+export type ColorValue =  keyof({
+    50: string,
+    100: string,
+    200: string,
+    300: string,
+    400: string,
+    500: string,
+    600: string,
+    700: string,
+    800: string,
+    900: string,
+    950: string
+})
+
+export type CategoryType = "income" | "expenses"
+
 export type Category = {
     id: string,
     title: string,
-    type: string,
+    type: CategoryType,
     currency: string,
-    color: number,
+    color: ColorValue,
     totalAmount: number
 }
 

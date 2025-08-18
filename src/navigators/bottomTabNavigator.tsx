@@ -4,8 +4,8 @@ import Ionicons from 'react-native-vector-icons/Ionicons'
 import MaterialComunityIcons from 'react-native-vector-icons/MaterialCommunityIcons'
 import { Provider } from "react-redux"
 import ReportsScreen from '../screens/reports'
+import TransactionsScreen from '../screens/transactions'
 import { store } from '../store'
-import CategoriesTopTabNavigator from './categoriesTopBArNavigator'
 
 
 const Tab = createBottomTabNavigator()
@@ -26,7 +26,7 @@ export default function TabNavigator() {
                             color={focused ? Color.pink[700] : Color.pink[400]}
                         />
                 }} />
-                <Tab.Screen name="categories" component={CategoriesTopTabNavigator} options={{
+                <Tab.Screen name="categories" component={TransactionsScreen} options={{
                     headerTitle: "Transactions",
                     tabBarShowLabel: false,
                     tabBarIcon: ({ focused }) =>
